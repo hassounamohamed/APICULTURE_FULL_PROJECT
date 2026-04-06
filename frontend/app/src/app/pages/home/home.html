@@ -1,0 +1,514 @@
+
+<div>
+  <!-- Ramadan Topbar 
+    <div class="ramadan-topbar">
+      <img src="assets/images/ramadhan_karim.png">
+    </div>
+  -->
+</div>
+<!-- Preloader -->
+<div *ngIf="isLoading" class="preloader-wrapper">
+  <div class="preloader"></div>
+</div>
+<!-- WhatsApp Floating Button -->
+<div class="whatsapp-container">
+  <div class="whatsapp-message">
+    💬 اسألنا على واتساب
+  </div>
+
+  <a
+    href="https://wa.me/21655716454"
+    aria-label="Chat with us via WhatsApp"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+  </a>
+</div>
+
+    <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-1" id="offcanvasCart">
+      <div class="offcanvas-header justify-content-center">
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="order-md-last">
+          <h4 class="d-flex justify-content-between align-items-center mb-3">
+            <span class="text-primary">Your cart</span>
+            <span class="badge bg-primary rounded-pill">3</span>
+          </h4>
+          <ul class="list-group mb-3">
+            <li class="list-group-item d-flex justify-content-between lh-sm">
+              <div>
+                <h6 class="my-0">Growers cider</h6>
+                <small class="text-body-secondary">Brief description</small>
+              </div>
+              <span class="text-body-secondary">$12</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between lh-sm">
+              <div>
+                <h6 class="my-0">Fresh grapes</h6>
+                <small class="text-body-secondary">Brief description</small>
+              </div>
+              <span class="text-body-secondary">$8</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between lh-sm">
+              <div>
+                <h6 class="my-0">Heinz tomato ketchup</h6>
+                <small class="text-body-secondary">Brief description</small>
+              </div>
+              <span class="text-body-secondary">$5</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between">
+              <span>Total (USD)</span>
+              <strong>$20</strong>
+            </li>
+          </ul>
+  
+          <button class="w-100 btn btn-primary btn-lg" type="submit">Continue to checkout</button>
+        </div>
+      </div>
+    </div>
+
+    <section style="background-image: url('/assets/images/3d-rendering-hexagonal-texture-background_23-2150796428.avif');background-repeat: no-repeat;background-size: cover;">
+      <div class="container-lg">
+        <div class="row">
+          <div class="col-lg-6 pt-5 mt-5">
+            <h2 class="display-1 ls-1"><span class="fw-bold text-primary">Apiculture</span> Vos Outils <span class="fw-bold">Livrés Chez Vous</span></h2>
+            <p class="fs-4">Équipez vos ruches avec nos outils apicoles professionnels.</p>
+            <div class="d-flex gap-3">
+              <a routerLink="/boutique" class="btn btn-primary text-uppercase fs-6 rounded-pill px-4 py-3 mt-3" style="z-index: 99;">Start Shopping</a>
+              <a href="#reduction-newsletter" class="btn btn-dark text-uppercase fs-6 rounded-pill px-4 py-3 mt-3" style="z-index: 99;">Join Now</a>
+            </div>
+            <div class="row my-5">
+              <div class="col">
+                <div class="row text-dark">
+                  <div class="col-auto"><p class="fs-1 fw-bold lh-sm mb-0">14k+</p></div>
+                  <div class="col"><p class="text-uppercase lh-sm mb-0">Product Varieties</p></div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="row text-dark">
+                  <div class="col-auto"><p class="fs-1 fw-bold lh-sm mb-0">50k+</p></div>
+                  <div class="col"><p class="text-uppercase lh-sm mb-0">Happy Customers</p></div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="row text-dark">
+                  <div class="col-auto"><p class="fs-1 fw-bold lh-sm mb-0">10+</p></div>
+                  <div class="col"><p class="text-uppercase lh-sm mb-0">Store Locations</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="row row-cols-1 row-cols-sm-3 row-cols-lg-3 g-0 justify-content-center">
+          <div class="col">
+            <div class="card border-0 bg-primary rounded-0 p-4 text-light">
+              <div class="row">
+                <div class="col-md-3 text-center">
+                  <svg width="60" height="60"><use xlink:href="#fresh"></use></svg>
+                </div>
+                <div class="col-md-9">
+                  <div class="card-body p-0">
+                    <h5 class="text-light">Directement de l'apiculteur</h5>
+                    <p class="card-text">Des outils apicoles sélectionnés pour la qualité et la durabilité.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card border-0 bg-secondary rounded-0 p-4 text-light">
+              <div class="row">
+                <div class="col-md-3 text-center">
+                  <svg width="60" height="60"><use xlink:href="#organic"></use></svg>
+                </div>
+                <div class="col-md-9">
+                  <div class="card-body p-0">
+                    <h5 class="text-light">Outils de qualité</h5>
+                    <p class="card-text">Des équipements fiables pour entretenir vos ruches en toute sécurité.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card border-0 bg-danger rounded-0 p-4 text-light">
+              <div class="row">
+                <div class="col-md-3 text-center">
+                  <svg width="60" height="60"><use xlink:href="#delivery"></use></svg>
+                </div>
+                <div class="col-md-9">
+                  <div class="card-body p-0">
+                    <h5 class="text-light">Livraison rapide</h5>
+                    <p class="card-text">Recevez vos outils apicoles directement chez vous, rapidement et facilement.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      
+      </div>
+    </section>
+
+    <app-category-carousel [categories]="categories" ></app-category-carousel>
+
+    <section class="py-3">
+      <div class="container-lg">
+        <div class="row">
+          <div class="col-md-12">
+
+            <div class="banner-blocks">
+            
+              <div class="banner-ad d-flex align-items-center large bg-info block-1" style="background: url('/assets/images/imgbanner1.png') no-repeat; background-size: cover;">
+                <div class="banner-content p-5">
+                  <div class="content-wrapper text-light">
+                    <h3 class="banner-title text-light">Offre valable jusqu’à fin 2026</h3>
+                    <p>Réductions jusqu'à 20%</p>
+                    <a routerLink="/boutique" class="btn-link text-white">Shop Now</a>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="banner-ad bg-success-subtle block-2" style="background:url('/assets/images/imgbanner2.png') no-repeat;background-size: cover">
+                <div class="banner-content align-items-center p-5">
+                  <div class="content-wrapper text-light">
+                    <h3 class="banner-title text-light">Offres combinées</h3>
+                    <p>Réductions jusqu'à 20%</p>
+                    <a routerLink="/boutique" class="btn-link text-white">Shop Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="banner-ad bg-danger block-3" style="background:url('/assets/images/imgbanner3.png') no-repeat;background-size: cover">
+                <div class="banner-content align-items-center p-5">
+                  <div class="content-wrapper text-light">
+                    <h3 class="banner-title text-light">Articles en solde</h3>
+                    <p>Réductions jusqu'à 40%</p>
+                    <a routerLink="/boutique" class="btn-link text-white">Shop Now</a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+            <!-- / Banner Blocks -->
+              
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <app-featured-products [products]="featuredProducts"></app-featured-products>
+
+    <section id="reduction-newsletter">
+      <div class="container-lg">
+
+        <div class="bg-secondary text-light py-5 my-5" style="background: url('/assets/images/banner-newsletter.jpg') no-repeat; background-size: cover;">
+          <div class="container">
+            <div class="row justify-content-center">
+              <div class="col-md-5 p-3">
+                <div class="section-header">
+                  <h2 class="section-title display-5 text-light">Bénéficiez de 10 % de réduction sur votre premier achat</h2>
+                </div>
+                <p>Inscrivez-vous et enregistrez-vous dès maintenant pour devenir membre.</p>
+              </div>
+              <div class="col-md-5 p-3">
+                <form [formGroup]="subForm" (ngSubmit)="sub()">
+
+                  <div class="mb-3">
+                    <label for="subName" class="form-label">
+                      Name
+                    </label>
+                    <input
+                      id="subName"
+                      type="text"
+                      class="form-control form-control-md rounded-0"
+                      formControlName="subName"
+                      placeholder="Enter your name">
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="subEmail" class="form-label">
+                      Email
+                    </label>
+                    <input
+                      id="subEmail"
+                      type="email"
+                      class="form-control form-control-md rounded-0"
+                      formControlName="subEmail"
+                      placeholder="Enter your email address">
+                  </div>
+
+                  <div class="d-grid gap-2">
+                    <button
+                      type="submit"
+                      class="btn btn-dark btn-md rounded-0"
+                      [disabled]="subForm.invalid">
+                      Submit
+                    </button>
+                  </div>
+
+                </form>
+
+                
+              </div>
+              
+            </div>
+            
+          </div>
+        </div>
+        
+      </div>
+    </section>
+    <app-popular-products [products]="popularProducts"></app-popular-products>
+    <app-latest-products [products]="latestProducts"></app-latest-products>
+
+<section id="latest-blog" class="pb-4">
+  <div class="container-lg">
+
+    <div class="row">
+      <div class="section-header d-flex align-items-center justify-content-between my-4">
+        <h2 class="section-title">Nos derniers articles</h2>
+        <a href="#" class="btn btn-primary">Voir tout</a>
+      </div>
+    </div>
+
+    <div class="row">
+
+      <!-- BLOG 1 -->
+      <div class="col-md-4">
+        <article class="post-item card border-0 shadow-sm p-3">
+          <div class="image-holder zoom-effect">
+            <a routerLink="/Conseils-Essentiels-pour-Bien-Demarrer-un-Rucher-en-Tunisie">
+              <img src="/assets/images/blog_aouclture1.png" alt="Conseils-Essentiels-pour-Bien-Demarrer-un-Rucher-en-Tunisie" class="card-img-top">
+            </a>
+          </div>
+          <div class="card-body">
+            <div class="post-meta d-flex text-uppercase gap-3 my-2 align-items-center">
+              <div class="meta-date"><svg width="16" height="16"><use xlink:href="#calendar"></use></svg>22 Aug 2021</div>
+              <div class="meta-categories"><svg width="16" height="16"><use xlink:href="#category"></use></svg>apiculture</div>
+            </div>
+            <div class="post-header">
+              <h3 class="post-title">
+                <a href="#" class="text-decoration-none">
+                  10 conseils essentiels pour bien démarrer un rucher en Tunisie
+                </a>
+              </h3>
+              <p>
+                Découvrez les étapes de base pour installer vos premières ruches, choisir le bon emplacement
+                et assurer une bonne santé à vos colonies d’abeilles…
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- BLOG 2 -->
+      <div class="col-md-4">
+        <article class="post-item card border-0 shadow-sm p-3">
+          <div class="image-holder zoom-effect">
+            <a routerLink="/Les-Meilleures-Pratiques-pour-Entretenir-vos-Abeilles-en-Ete-en-Tunisie">
+              <img src="/assets/images/blog_aouclture2.png" alt="post" class="card-img-top">
+            </a>
+          </div>
+          <div class="card-body">
+            <div class="post-meta d-flex text-uppercase gap-3 my-2 align-items-center">
+              <div class="meta-date"><svg width="16" height="16"><use xlink:href="#calendar"></use></svg>25 Aug 2021</div>
+              <div class="meta-categories"><svg width="16" height="16"><use xlink:href="#category"></use></svg>guides</div>
+            </div>
+            <div class="post-header">
+              <h3 class="post-title">
+                <a href="#" class="text-decoration-none">
+                  Les meilleures pratiques pour entretenir vos abeilles en été
+                </a>
+              </h3>
+              <p>
+                Températures élevées, manque d’eau, stress thermique… Apprenez comment protéger vos ruches
+                et maintenir une production de miel stable pendant les fortes chaleurs tunisiennes…
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- BLOG 3 -->
+      <div class="col-md-4">
+        <article class="post-item card border-0 shadow-sm p-3">
+          <div class="image-holder zoom-effect">
+            <a routerLink="/Les-Varietes-de-Miel-Tunisien-a-Decouvrir-et-Leurs-Bienfaits">
+              <img src="/assets/images/blog_aouclture3.png" alt="post" class="card-img-top">
+            </a>
+          </div>
+          <div class="card-body">
+            <div class="post-meta d-flex text-uppercase gap-3 my-2 align-items-center">
+              <div class="meta-date"><svg width="16" height="16"><use xlink:href="#calendar"></use></svg>28 Aug 2021</div>
+              <div class="meta-categories"><svg width="16" height="16"><use xlink:href="#category"></use></svg>inspiration</div>
+            </div>
+            <div class="post-header">
+              <h3 class="post-title">
+                <a href="#" class="text-decoration-none">
+                  Les variétés de miel tunisien à découvrir et leurs bienfaits
+                </a>
+              </h3>
+              <p>
+                Du miel d’eucalyptus au miel de romarin, explorez les saveurs locales les plus appréciées et
+                apprenez comment chaque type de miel contribue à votre bien-être…
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="our stories" class="pb-4">
+  <div class="container-lg">
+
+    <div class="row">
+      <div class="section-header d-flex align-items-center justify-content-between my-4">
+        <h2 class="section-title">Nos stories récentes</h2>
+      </div>
+    </div>
+    <div class="row">
+      <app-video-stories></app-video-stories>
+    </div>
+
+  </div>
+</section>
+    <section class="pb-4 my-4">
+      <div class="container-lg">
+
+        <div class="bg-warning pt-5 rounded-5">
+          <div class="container">
+            <div class="row justify-content-center align-items-center">
+              <div class="col-md-4">
+                <h2 class="mt-4">Download Apiculture Galai App</h2>
+                <p>Online Orders made easy, fast and reliable</p>
+                <div class="d-flex gap-2 flex-wrap mb-5">
+                  <a href="#" title="App store"><img src="/assets/images/img-app-store.png" alt="app-store"></a>
+                  <a href="#" title="Google Play"><img src="/assets/images/img-google-play.png" alt="google-play"></a>
+                </div>
+              </div>
+              <div class="col-md-5">
+                <img src="/assets/images/banner-onlineapp.png" alt="phone" class="img-fluid">
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+
+<section class="py-4">
+  <div class="container-lg">
+    <h2 class="my-4">Les internautes recherchent aussi</h2>
+
+    <!-- FR -->
+    <a href="#" class="btn btn-warning me-2 mb-2">Ruche Dadant Tunisie</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Ruchette 5 cadres</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Cadres de ruche en bois</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Cire d'abeille naturelle</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Matériel apicole Tunisie</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Extracteur de miel manuel</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Équipement de protection apiculteur</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Nourrisseur couvre-cadre</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Outils apiculture pas cher</a>
+
+    <!-- EN -->
+    <a href="#" class="btn btn-warning me-2 mb-2">Beekeeping equipment Tunisia</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Natural raw honey Tunisia</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Beehive frames</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Bee smoker tool</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Protective beekeeping suit</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Honey extractor electric</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Queen rearing supplies</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">Bee pollen organic</a>
+
+    <!-- AR (4–6 lines) -->
+    <a href="#" class="btn btn-warning me-2 mb-2">عسل طبيعي تونسي</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">معدات تربية النحل تونس</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">خلايا نحل دادان</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">إطارات خشبية للخلايا</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">ملكات نحل ملقحة</a>
+    <a href="#" class="btn btn-warning me-2 mb-2">شمع نحل طبيعي</a>
+
+  </div>
+</section>
+
+
+<section class="py-5">
+  <div class="container-lg">
+    <div class="row row-cols-1 row-cols-sm-3 row-cols-lg-5">
+      
+      <!-- Gardé tel quel -->
+      <div class="col">
+        <div class="card mb-3 border border-dark-subtle p-3">
+          <div class="text-dark mb-3">
+            <svg width="32" height="32"><use xlink:href="#package"></use></svg>
+          </div>
+          <div class="card-body p-0">
+            <h5>Livraison rapide</h5>
+            <p class="card-text">Recevez vos outils apicoles rapidement et facilement.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Changé -->
+      <div class="col">
+        <div class="card mb-3 border border-dark-subtle p-3">
+          <div class="text-dark mb-3">
+            <svg width="32" height="32"><use xlink:href="#secure"></use></svg>
+          </div>
+          <div class="card-body p-0">
+            <h5>Paiement sécurisé</h5>
+            <p class="card-text">Transactions 100% sécurisées pour vos achats apicoles.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Changé -->
+      <div class="col">
+        <div class="card mb-3 border border-dark-subtle p-3">
+          <div class="text-dark mb-3">
+            <svg width="32" height="32"><use xlink:href="#quality"></use></svg>
+          </div>
+          <div class="card-body p-0">
+            <h5>Qualité garantie</h5>
+            <p class="card-text">Du matériel apicole testé et approuvé par les apiculteurs.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Changé -->
+      <div class="col">
+        <div class="card mb-3 border border-dark-subtle p-3">
+          <div class="text-dark mb-3">
+            <svg width="32" height="32"><use xlink:href="#savings"></use></svg>
+          </div>
+          <div class="card-body p-0">
+            <h5>Économies garanties</h5>
+            <p class="card-text">Les meilleurs prix du marché pour votre matériel apicole.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Changé -->
+      <div class="col">
+        <div class="card mb-3 border border-dark-subtle p-3">
+          <div class="text-dark mb-3">
+            <svg width="32" height="32"><use xlink:href="#offers"></use></svg>
+          </div>
+          <div class="card-body p-0">
+            <h5>Offres quotidiennes</h5>
+            <p class="card-text">Promotions régulières sur ruches, cadres, cire et équipements.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

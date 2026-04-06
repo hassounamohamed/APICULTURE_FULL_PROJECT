@@ -1,0 +1,24 @@
+{
+  "routes": {
+    "/": {},
+    "/a-propos": {},
+    "/bienfaits-miel": {},
+    "/boutique": {},
+    "/categories": {},
+    "/client-order-view": {},
+    "/contact": {},
+    "/dashboard": {},
+    "/debuter-en-apiculture": {},
+    "/entretien-des-ruches": {},
+    "/images": {},
+    "/login": {},
+    "/orders": {},
+    "/panier": {},
+    "/product/1": {},
+    "/product/2": {},
+    "/product/3": {},
+    "/product/4": {},
+    "/product/5": {},
+    "/products": {}
+  }
+}

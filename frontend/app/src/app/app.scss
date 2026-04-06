@@ -1,0 +1,38 @@
+// src/app/app.scss
+@font-face {
+  font-family: 'Roboto';
+  src: url('/assets/fonts/roboto-v30-latin-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('/assets/fonts/roboto-v30-latin-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.menu-boutique,
+.menu-boutique__label {
+  font-weight: 700;
+}
+
+.subcategory-toggle {
+  min-width: 24px;
+  font-size: 18px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.menu-subcategory-list {
+  display: none;
+}
+
+.menu-subcategory-list.is-open,
+.menu-subcategory-list.is-open {
+  display: block;
+}
+

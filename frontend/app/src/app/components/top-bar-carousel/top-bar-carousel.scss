@@ -1,0 +1,53 @@
+.top-bar {
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 0.85rem;
+}
+
+.scroll-container {
+  width: 100%;
+  overflow: hidden;
+}
+
+.scroll-track {
+  display: inline-flex;
+  align-items: center;
+
+  /* 📱 Mobile gap (default) */
+  gap: 2.5rem;
+
+  min-width: max-content;
+  animation: scroll-left 20s linear infinite;
+
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+}
+
+/* 🖥 Desktop gap */
+@media (min-width: 768px) {
+  .scroll-track {
+    gap: 5rem;
+  }
+}
+
+.scroll-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: white;
+}
+
+.scroll-item.highlight {
+  color: #ffc107;
+}
+
+@keyframes scroll-left {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
