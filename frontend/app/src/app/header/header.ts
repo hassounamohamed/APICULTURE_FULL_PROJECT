@@ -17,12 +17,13 @@ import { TopBarCarousel } from "../components/top-bar-carousel/top-bar-carousel"
   standalone: true
 })
 export class Header implements OnInit {
-  // Open Boutique categories in mobile menu (only open, not toggle)
+  // Toggle Boutique categories in mobile menu
   toggleCategoriesMenu() {
+    this.showCategories = !this.showCategories;
     if (!this.showCategories) {
-      this.showCategories = true;
-      this.cdRef.detectChanges();
+      this.expandedCategoryIds.clear();
     }
+    this.cdRef.detectChanges();
   }
 
   expandedCategoryIds = new Set<number>();
@@ -123,7 +124,12 @@ export class Header implements OnInit {
 
   isEquipementApicultrice(category: Category) {
     const normalized = this.normalizeCategoryName(category.name);
-    return normalized === 'equipement apicultrice' || normalized === 'equipement apicultrices';
+    return normalized === 'equipement apicultrice'
+      || normalized === 'equipement apicultrices'
+      || normalized === 'equipement apiculteur'
+      || normalized === 'equipement apiculteurs'
+      || normalized === 'equipement apiculter'
+      || normalized === 'equipement apiculters';
   }
 
   toggleCategorySubcategories(categoryId: number) {

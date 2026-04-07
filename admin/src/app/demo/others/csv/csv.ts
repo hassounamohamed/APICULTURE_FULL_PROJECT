@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component } from '@angular/core';
+import { Component, ChangeDetectorRef, inject } from '@angular/core';
 import * as Papa from 'papaparse';
 import * as XLSX from 'xlsx';
 import { NgApexchartsModule, ApexOptions } from 'ng-apexcharts';
@@ -12,6 +12,7 @@ import { NgApexchartsModule, ApexOptions } from 'ng-apexcharts';
   styleUrl: './csv.scss',
 })
 export class CSV {
+  private cdr = inject(ChangeDetectorRef);
   step = 1;
   rawData: any[] = [];
   selectedFileName = '';
@@ -56,14 +57,18 @@ export class CSV {
         complete: (result: any) => {
           this.rawData = result.data || [];
           this.isUploading = false;
+          this.isAnalyzing = false;
           this.uploadReady = this.rawData.length > 0;
           if (!this.uploadReady) {
             this.uploadError = 'No rows found in the file.';
           }
+          this.cdr.detectChanges();
         },
         error: () => {
           this.isUploading = false;
+          this.isAnalyzing = false;
           this.uploadError = 'Failed to read CSV file.';
+          this.cdr.detectChanges();
         }
       });
     } else if (fileName.endsWith('.xlsx') || fileName.endsWith('.xls')) {
@@ -75,19 +80,25 @@ export class CSV {
         this.rawData = XLSX.utils.sheet_to_json(sheet) as any[];
 
         this.isUploading = false;
+        this.isAnalyzing = false;
         this.uploadReady = this.rawData.length > 0;
         if (!this.uploadReady) {
           this.uploadError = 'No rows found in the file.';
         }
+        this.cdr.detectChanges();
       };
       reader.onerror = () => {
         this.isUploading = false;
+        this.isAnalyzing = false;
         this.uploadError = 'Failed to read Excel file.';
+        this.cdr.detectChanges();
       };
       reader.readAsArrayBuffer(file);
     } else {
       this.isUploading = false;
+      this.isAnalyzing = false;
       this.uploadError = 'Unsupported file format. Use CSV or Excel.';
+      this.cdr.detectChanges();
     }
   }
 
@@ -98,11 +109,16 @@ export class CSV {
     }
 
     this.isAnalyzing = true;
+    this.isUploading = false;
     this.uploadError = '';
     setTimeout(() => {
-      this.processData();
-      this.step = 2;
-      this.isAnalyzing = false;
+      try {
+        this.processData();
+        this.step = 2;
+      } finally {
+        this.isAnalyzing = false;
+        this.cdr.detectChanges();
+      }
     }, 0);
   }
 

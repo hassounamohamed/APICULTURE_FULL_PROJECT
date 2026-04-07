@@ -596,3 +596,25 @@ def get_top_products_crud(period: str, db: Session):
         }
         for r in results
     ]
+
+# mohamed: provide public stats counts for the home page (products, customers, locations).
+def get_public_stats(db: Session):
+    product_count = db.query(func.count(Product.id)).scalar() or 0
+    happy_customers = (
+        db.query(func.count(func.distinct(Order.email)))
+        .filter(Order.email.isnot(None), Order.email != "")
+        .scalar()
+        or 0
+    )
+    store_locations = (
+        db.query(func.count(func.distinct(Order.location)))
+        .filter(Order.location.isnot(None), Order.location != "")
+        .scalar()
+        or 0
+    )
+
+    return {
+        "product_count": int(product_count),
+        "happy_customers": int(happy_customers),
+        "store_locations": int(store_locations),
+    }

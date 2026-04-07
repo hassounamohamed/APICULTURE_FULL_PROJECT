@@ -11,7 +11,7 @@ from schemas.vetrineSchemas import CategoryBase, OrederStatus, ProductBase, Orde
 from crud.vetrineCrud import (
     create_category, create_story, create_subcategory, delete_category, delete_order, delete_product, delete_story, delete_subcategory, get_This_year_sales_crud, get_categories, get_category_by_id,
     get_products, get_product_by_id, create_product, get_orders, create_order,
-    get_cart_items, add_to_cart, get_stories, get_story, get_subcategories, get_top_products_crud, getMonthlyStatus, getOrdersAnalytics, getSalesAnalytics, getUsersAnalytics, getViewsAnalytics, getWeeklyIncome, remove_from_cart, update_category, update_product, get_product_by_slug_db, caclulate_max_shipping_cost, update_story, update_subcategory
+    get_cart_items, add_to_cart, get_stories, get_story, get_subcategories, get_top_products_crud, getMonthlyStatus, getOrdersAnalytics, getSalesAnalytics, getUsersAnalytics, getViewsAnalytics, getWeeklyIncome, remove_from_cart, update_category, update_product, get_product_by_slug_db, caclulate_max_shipping_cost, update_story, update_subcategory, get_public_stats
 )
 from controller.sendMail import AdminEmail, send_email_via_gmail
 from fastapi import Request
@@ -357,6 +357,13 @@ class AnalyticEcommerceItem(BaseModel):
     number: str
 
 
+# mohamed: public stats payload for the home page.
+class PublicStats(BaseModel):
+    product_count: int
+    happy_customers: int
+    store_locations: int
+
+
 # API Endpoint
 @router.get("/analytics", response_model=List[AnalyticEcommerceItem], dependencies=[Depends(check_admin)])
 def get_analytics(db: Session = Depends(get_db)):
@@ -370,6 +377,11 @@ def get_analytics(db: Session = Depends(get_db)):
     analytics_data.append(getOrders)
     analytics_data.append(getSales)
     return analytics_data
+
+# mohamed: public stats endpoint (no auth) for homepage counters.
+@router.get("/public-stats", response_model=PublicStats)
+def get_public_stats_endpoint(db: Session = Depends(get_db)):
+    return get_public_stats(db)
 
 # Recent Orders
 @router.get("/analytics/recent-orders", response_model=List[OrderBase], dependencies=[Depends(check_admin)])

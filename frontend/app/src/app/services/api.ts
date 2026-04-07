@@ -77,6 +77,13 @@ export interface Story {
   updated_at: string;
 }
 
+// mohamed: stats payload for homepage counters.
+export interface PublicStats {
+  product_count: number;
+  happy_customers: number;
+  store_locations: number;
+}
+
 @Injectable({
   providedIn: 'root',
 })
@@ -271,6 +278,13 @@ export class Api {
   getStories(): Observable<Story[]> {
     return this.http
       .get<Story[]>(`${this.apiUrl}/stories`)
+      .pipe(catchError(this.handleError));
+  }
+
+  // mohamed: public stats for homepage counters.
+  getPublicStats(): Observable<PublicStats> {
+    return this.http
+      .get<PublicStats>(`${this.apiUrl}/public-stats`)
       .pipe(catchError(this.handleError));
   }
 

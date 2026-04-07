@@ -293,8 +293,9 @@ export class Api {
   }
 /** Get all subcategories */
   getSubCategories(): Observable<SubCategory[]> {
+    // mohamed: subcategories are public; avoid auth header so list loads even without token.
     return this.http
-      .get<SubCategory[]>(`${this.apiUrl}/subcategories`, { headers: this.getAuthHeaders() })
+      .get<SubCategory[]>(`${this.apiUrl}/subcategories`)
       .pipe(catchError(this.handleError));
   }
 
